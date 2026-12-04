@@ -1,0 +1,2 @@
+model,epochs,learning_rate,train_batch_size,eval_batch_size,max_length,test_precision,test_recall,test_f1,test_accuracy
+answerdotai/ModernBERT-base,3,2e-05,16,16,256,0.839294710327456,0.884915014164306,0.8615013358614153,0.9679833559684456
