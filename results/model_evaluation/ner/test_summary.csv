@@ -1,0 +1,2 @@
+model,epochs,learning_rate,train_batch_size,eval_batch_size,max_length,test_precision,test_recall,test_f1,test_accuracy
+bert-base-cased,3,2e-05,16,16,256,0.8711156393275599,0.90828611898017,0.8893126462685274,0.9698397440947983

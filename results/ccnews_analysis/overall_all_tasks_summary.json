@@ -1,0 +1,11 @@
+{
+  "rows": 125000,
+  "theme_threshold": 0.63437831,
+  "bias_threshold": 0.705,
+  "theme_coverage": 0.748096,
+  "theme_uncertainty_rate": 0.251904,
+  "mean_theme_confidence": 0.7843952427739501,
+  "mean_bias_probability": 0.17522916698505886,
+  "mean_bias_ratio_0705": 0.08214075776270764,
+  "mean_unique_ner_entities": 23.585216
+}

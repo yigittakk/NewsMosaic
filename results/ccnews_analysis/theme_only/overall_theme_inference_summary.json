@@ -1,0 +1,13 @@
+{
+  "model": "theme_roberta_joint_external_ccnews",
+  "threshold": 0.63437831,
+  "threshold_calibration_split": "external_validation",
+  "threshold_target_retained_accuracy": 0.9,
+  "rows": 125000,
+  "certain_rows": 93512,
+  "uncertain_rows": 31488,
+  "coverage": 0.748096,
+  "uncertainty_rate": 0.251904,
+  "mean_confidence": 0.7843952427739501,
+  "median_confidence": 0.8678452968597412
+}

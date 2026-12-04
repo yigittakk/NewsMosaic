@@ -1,0 +1,12 @@
+task,model,evaluation_dataset,split,f1_metric,f1_score,accuracy,source_file
+Theme,Linear SVM (13 classes),13-class benchmark,Test,Macro-F1,0.7523986362976509,0.7499428571428571,theme/baselines_13_classes/model_summary.csv
+Theme,Logistic Regression (13 classes),13-class benchmark,Test,Macro-F1,0.7523582263015778,0.7495142857142857,theme/baselines_13_classes/model_summary.csv
+Theme,RoBERTa-base (13 classes),13-class benchmark,Test,Macro-F1,0.8247121792640031,0.8236,theme/roberta_13_classes/overall_metrics.json
+Theme,Final joint RoBERTa (16 classes),External labeled benchmark,Test,Macro-F1,0.8353867128463478,0.8566782443953268,theme/final_joint_roberta_16_classes/joint_model_evaluation_summary.csv
+Bias,Logistic Regression,BABE,Test,Macro-F1,0.7360163976752396,0.748496993987976,bias/baselines/babe_baseline_metrics.csv
+Bias,Linear SVM,BABE,Test,Macro-F1,0.7441728837611816,0.749498997995992,bias/baselines/babe_baseline_metrics.csv
+Bias,SetFit,BABE,Test,Macro-F1,0.8211577569717105,0.8216432865731463,bias/baselines/babe_setfit_metrics.csv
+Bias,ModernBERT-base,BABE,Test,Macro-F1,0.8288171574325197,0.8296593186372746,bias/babe/babe_modernbert_metrics.csv
+Bias,ModernBERT-base,MBIC,External test,Macro-F1,0.7932015782595598,0.8085106382978723,bias/mbic/mbic_modernbert_metrics.json
+Bias,ModernBERT-base,BASIL,External test,Macro-F1,0.5342418760634862,0.7717186912373073,bias/basil/basil_modernbert_metrics.json
+NER,bert-base-cased,CoNLL-2003,Test,Entity-level F1,0.8893126462685274,0.9698397440947983,ner/test_summary.csv

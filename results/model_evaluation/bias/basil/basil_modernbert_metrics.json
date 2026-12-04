@@ -1,0 +1,22 @@
+{
+  "dataset": "BASIL",
+  "evaluation_type": "external_zero_shot_transfer",
+  "training_dataset": "BABE",
+  "target_definition": "sentence contains lexical-bias annotation",
+  "n_samples": 7977,
+  "positive_samples": 449,
+  "negative_samples": 7528,
+  "majority_class_accuracy": 0.9437131753792153,
+  "accuracy": 0.7717186912373073,
+  "macro_precision": 0.5449535604265192,
+  "macro_recall": 0.6497219585854976,
+  "macro_f1": 0.5342418760634862,
+  "weighted_f1": 0.829378528910305,
+  "biased_precision": 0.12554585152838427,
+  "biased_recall": 0.512249443207127,
+  "biased_f1": 0.20166593599298555,
+  "average_precision": 0.13435682740668115,
+  "roc_auc": 0.7263573083650289,
+  "max_length": 256,
+  "batch_size": 16
+}

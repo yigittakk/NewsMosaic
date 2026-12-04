@@ -1,0 +1,14 @@
+{
+  "dataset": "MBIC",
+  "evaluation_type": "external_zero_shot_transfer",
+  "training_dataset": "BABE",
+  "n_samples": 1551,
+  "majority_class_accuracy": 0.6563507414571245,
+  "accuracy": 0.8085106382978723,
+  "macro_precision": 0.7877367440879862,
+  "macro_recall": 0.8018352580382386,
+  "macro_f1": 0.7932015782595598,
+  "weighted_f1": 0.8107961140855825,
+  "max_length": 256,
+  "batch_size": 16
+}

@@ -1,0 +1,2 @@
+dataset,evaluation_type,training_dataset,n_samples,majority_class_accuracy,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,max_length,batch_size
+MBIC,external_zero_shot_transfer,BABE,1551,0.6563507414571245,0.8085106382978723,0.7877367440879862,0.8018352580382386,0.7932015782595598,0.8107961140855825,256,16

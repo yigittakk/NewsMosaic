@@ -1,0 +1,35 @@
+{
+  "model_name": "roberta-base",
+  "pilot": false,
+  "max_length": 256,
+  "num_epochs": 2,
+  "learning_rate": 2e-05,
+  "train_batch_size": 8,
+  "eval_batch_size": 16,
+  "gradient_accumulation_steps": 2,
+  "train_rows": 280000,
+  "validation_rows": 35000,
+  "test_rows": 35000,
+  "labels": [
+    "ARTS_CULTURE",
+    "BUSINESS_FINANCE",
+    "ENTERTAINMENT",
+    "FAMILY_RELATIONSHIPS",
+    "FOOD",
+    "HEALTH",
+    "LIFESTYLE",
+    "OTHER",
+    "POLITICS_NEWS",
+    "SCIENCE_EDUCATION",
+    "SPORTS",
+    "TECHNOLOGY",
+    "TRAVEL"
+  ],
+  "test_metrics": {
+    "accuracy": 0.8236,
+    "macro_f1": 0.8247121792640031,
+    "weighted_f1": 0.8235579090535533
+  },
+  "cuda_available": true,
+  "device_name": "Tesla T4"
+}
